@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - OneIntegrationTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>OneIntegrationTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.example.one.html">com.example.one</a> &gt; OneIntegrationTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.649s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+<li>
+<a href="#">Standard error</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">shouldReturnCompositeResponse()</td>
+<td class="success">0.649s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre id="class-stdout">13:57:27.532 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.one.OneIntegrationTest]: OneIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:57:27.593 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.one.OneApplication for test class com.example.one.OneIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-02-05T13:57:27.744-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : Starting OneIntegrationTest using Java 23.0.2 with PID 26348 (started by pablogonzalezramirez in /Users/pablogonzalezramirez/workspace/antigravity/be/microservices/demo-gateway-one/microservice-one)
+2026-02-05T13:57:27.745-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-02-05T13:57:28.175-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-02-05T13:57:28.182-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-05T13:57:28.182-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-02-05T13:57:28.215-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-05T13:57:28.216-06:00  INFO 26348 --- [microservice-one] [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 375 ms
+2026-02-05T13:57:28.856-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring TestDispatcherServlet ''
+2026-02-05T13:57:28.856-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-02-05T13:57:28.857-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-02-05T13:57:28.875-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 60063 (http) with context path '/'
+2026-02-05T13:57:28.880-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : Started OneIntegrationTest in 1.237 seconds (process running for 1.925)
+2026-02-05T13:57:29.464-06:00  INFO 26348 --- [microservice-one] [qtp545851930-72] WireMock                                 : Request received:
+127.0.0.1 - GET /api/two/message
+
+Accept-Encoding: [gzip, x-gzip, deflate]
+Host: [localhost:11216]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.3.1 (Java/23.0.2)]
+
+
+
+Matched response definition:
+{
+  &quot;status&quot; : 200,
+  &quot;body&quot; : &quot;{\&quot;content\&quot;: \&quot;Mocked Two Response\&quot;}&quot;,
+  &quot;headers&quot; : {
+    &quot;Content-Type&quot; : &quot;application/json&quot;
+  }
+}
+
+Response:
+HTTP/1.1 200
+Content-Type: [application/json]
+Matched-Stub-Id: [178e8bbd-1432-47c8-8842-d15b74508a59]
+
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
+</span>
+</div>
+<div class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre id="class-stderr">WARNING: A Java agent has been loaded dynamically (/Users/pablogonzalezramirez/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.19/154da3a65b4f4a909d3e5bdec55d1b2b4cbb6ce1/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stderr">Copy</button>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Feb 5, 2026, 1:57:29 PM</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.one.OneIntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-05T19:57:28.883Z" hostname="Mac" time="0.649">
+  <properties/>
+  <testcase name="shouldReturnCompositeResponse()" classname="com.example.one.OneIntegrationTest" time="0.649"/>
+  <system-out><![CDATA[13:57:27.532 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.one.OneIntegrationTest]: OneIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:57:27.593 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.one.OneApplication for test class com.example.one.OneIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-02-05T13:57:27.744-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : Starting OneIntegrationTest using Java 23.0.2 with PID 26348 (started by pablogonzalezramirez in /Users/pablogonzalezramirez/workspace/antigravity/be/microservices/demo-gateway-one/microservice-one)
+2026-02-05T13:57:27.745-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : No active profile set, falling back to 1 default profile: "default"
+2026-02-05T13:57:28.175-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-02-05T13:57:28.182-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-05T13:57:28.182-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-02-05T13:57:28.215-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-05T13:57:28.216-06:00  INFO 26348 --- [microservice-one] [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 375 ms
+2026-02-05T13:57:28.856-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring TestDispatcherServlet ''
+2026-02-05T13:57:28.856-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-02-05T13:57:28.857-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-02-05T13:57:28.875-06:00  INFO 26348 --- [microservice-one] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 60063 (http) with context path '/'
+2026-02-05T13:57:28.880-06:00  INFO 26348 --- [microservice-one] [    Test worker] com.example.one.OneIntegrationTest       : Started OneIntegrationTest in 1.237 seconds (process running for 1.925)
+2026-02-05T13:57:29.464-06:00  INFO 26348 --- [microservice-one] [qtp545851930-72] WireMock                                 : Request received:
+127.0.0.1 - GET /api/two/message
+
+Accept-Encoding: [gzip, x-gzip, deflate]
+Host: [localhost:11216]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.3.1 (Java/23.0.2)]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "{\"content\": \"Mocked Two Response\"}",
+  "headers" : {
+    "Content-Type" : "application/json"
+  }
+}
+
+Response:
+HTTP/1.1 200
+Content-Type: [application/json]
+Matched-Stub-Id: [178e8bbd-1432-47c8-8842-d15b74508a59]
+
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/pablogonzalezramirez/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.19/154da3a65b4f4a909d3e5bdec55d1b2b4cbb6ce1/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
