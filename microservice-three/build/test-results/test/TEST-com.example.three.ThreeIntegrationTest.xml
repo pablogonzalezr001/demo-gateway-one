@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.three.ThreeIntegrationTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-02-05T20:37:39.188Z" hostname="Mac" time="0.002">
+  <properties/>
+  <testcase name="initializationError" classname="com.example.three.ThreeIntegrationTest" time="0.002">
+    <failure message="org.testcontainers.containers.ContainerFetchException: Can't get Docker image: RemoteDockerImage(imageName=mongo:latest, imagePullPolicy=DefaultPullPolicy(), imageNameSubstitutor=org.testcontainers.utility.ImageNameSubstitutor$LogWrappedImageNameSubstitutor@7a7d1b47)" type="org.testcontainers.containers.ContainerFetchException">org.testcontainers.containers.ContainerFetchException: Can't get Docker image: RemoteDockerImage(imageName=mongo:latest, imagePullPolicy=DefaultPullPolicy(), imageNameSubstitutor=org.testcontainers.utility.ImageNameSubstitutor$LogWrappedImageNameSubstitutor@7a7d1b47)
+	at app//org.testcontainers.containers.GenericContainer.getDockerImageName(GenericContainer.java:1364)
+	at app//org.springframework.boot.testcontainers.service.connection.ServiceConnectionContextCustomizerFactory.createSource(ServiceConnectionContextCustomizerFactory.java:88)
+	at app//org.springframework.boot.testcontainers.service.connection.ServiceConnectionContextCustomizerFactory.lambda$collectSources$0(ServiceConnectionContextCustomizerFactory.java:63)
+	at app//org.springframework.core.annotation.TypeMappedAnnotations$AggregatesSpliterator.tryAdvance(TypeMappedAnnotations.java:610)
+	at app//org.springframework.core.annotation.TypeMappedAnnotations$AggregatesSpliterator.tryAdvance(TypeMappedAnnotations.java:577)
+	at java.base@23.0.2/java.util.Spliterator.forEachRemaining(Spliterator.java:332)
+	at java.base@23.0.2/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:807)
+	at app//org.springframework.boot.testcontainers.service.connection.ServiceConnectionContextCustomizerFactory.lambda$collectSources$1(ServiceConnectionContextCustomizerFactory.java:63)
+	at app//org.springframework.util.ReflectionUtils.doWithLocalFields(ReflectionUtils.java:691)
+	at app//org.springframework.boot.testcontainers.service.connection.ServiceConnectionContextCustomizerFactory.collectSources(ServiceConnectionContextCustomizerFactory.java:60)
+	at app//org.springframework.boot.testcontainers.service.connection.ServiceConnectionContextCustomizerFactory.createContextCustomizer(ServiceConnectionContextCustomizerFactory.java:52)
+	at app//org.springframework.test.context.support.AbstractTestContextBootstrapper.getContextCustomizers(AbstractTestContextBootstrapper.java:360)
+	at app//org.springframework.test.context.support.AbstractTestContextBootstrapper.buildMergedContextConfiguration(AbstractTestContextBootstrapper.java:332)
+	at app//org.springframework.test.context.support.AbstractTestContextBootstrapper.buildDefaultMergedContextConfiguration(AbstractTestContextBootstrapper.java:267)
+	at app//org.springframework.test.context.support.AbstractTestContextBootstrapper.buildMergedContextConfiguration(AbstractTestContextBootstrapper.java:215)
+	at app//org.springframework.test.context.support.AbstractTestContextBootstrapper.buildTestContext(AbstractTestContextBootstrapper.java:108)
+	at app//org.springframework.boot.test.context.SpringBootTestContextBootstrapper.buildTestContext(SpringBootTestContextBootstrapper.java:111)
+	at app//org.springframework.test.context.TestContextManager.&lt;init&gt;(TestContextManager.java:142)
+	at app//org.springframework.test.context.TestContextManager.&lt;init&gt;(TestContextManager.java:126)
+	at app//org.springframework.test.context.junit.jupiter.SpringExtension.getTestContextManager(SpringExtension.java:366)
+	at app//org.springframework.test.context.junit.jupiter.SpringExtension.beforeAll(SpringExtension.java:131)
+	at java.base@23.0.2/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: org.testcontainers.containers.ContainerFetchException: Can't get Docker image: RemoteDockerImage(imageName=testcontainers/ryuk:0.7.0, imagePullPolicy=DefaultPullPolicy(), imageNameSubstitutor=org.testcontainers.utility.ImageNameSubstitutor$LogWrappedImageNameSubstitutor@7a7d1b47)
+	at app//org.testcontainers.containers.GenericContainer.getDockerImageName(GenericContainer.java:1364)
+	at app//org.testcontainers.containers.GenericContainer.doStart(GenericContainer.java:359)
+	at app//org.testcontainers.containers.GenericContainer.start(GenericContainer.java:330)
+	at app//org.testcontainers.utility.RyukResourceReaper.maybeStart(RyukResourceReaper.java:78)
+	at app//org.testcontainers.utility.RyukResourceReaper.init(RyukResourceReaper.java:42)
+	at app//org.testcontainers.DockerClientFactory.client(DockerClientFactory.java:232)
+	at app//org.testcontainers.images.LocalImagesCache.get(LocalImagesCache.java:31)
+	at app//org.testcontainers.images.AbstractImagePullPolicy.shouldPull(AbstractImagePullPolicy.java:18)
+	at app//org.testcontainers.images.RemoteDockerImage.resolve(RemoteDockerImage.java:75)
+	at app//org.testcontainers.images.RemoteDockerImage.resolve(RemoteDockerImage.java:33)
+	at app//org.testcontainers.utility.LazyFuture.getResolvedValue(LazyFuture.java:20)
+	at app//org.testcontainers.utility.LazyFuture.get(LazyFuture.java:41)
+	at app//org.testcontainers.containers.GenericContainer.getDockerImageName(GenericContainer.java:1362)
+	... 21 more
+Caused by: com.github.dockerjava.api.exception.BadRequestException: Status 400: {&quot;message&quot;:&quot;client version 1.32 is too old. Minimum supported API version is 1.44, please upgrade your client to a newer version&quot;}
+
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.DefaultInvocationBuilder.execute(DefaultInvocationBuilder.java:237)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.DefaultInvocationBuilder.get(DefaultInvocationBuilder.java:202)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.DefaultInvocationBuilder.get(DefaultInvocationBuilder.java:74)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.exec.InspectImageCmdExec.execute(InspectImageCmdExec.java:28)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.exec.InspectImageCmdExec.execute(InspectImageCmdExec.java:13)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.exec.AbstrSyncDockerCmdExec.exec(AbstrSyncDockerCmdExec.java:21)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.command.AbstrDockerCmd.exec(AbstrDockerCmd.java:33)
+	at app//org.testcontainers.shaded.com.github.dockerjava.core.command.InspectImageCmdImpl.exec(InspectImageCmdImpl.java:39)
+	at app//org.testcontainers.images.LocalImagesCache.refreshCache(LocalImagesCache.java:42)
+	at app//org.testcontainers.images.AbstractImagePullPolicy.shouldPull(AbstractImagePullPolicy.java:24)
+	at app//org.testcontainers.images.RemoteDockerImage.resolve(RemoteDockerImage.java:75)
+	at app//org.testcontainers.images.RemoteDockerImage.resolve(RemoteDockerImage.java:33)
+	at app//org.testcontainers.utility.LazyFuture.getResolvedValue(LazyFuture.java:20)
+	at app//org.testcontainers.utility.LazyFuture.get(LazyFuture.java:41)
+	at app//org.testcontainers.containers.GenericContainer.getDockerImageName(GenericContainer.java:1362)
+	... 33 more
+</failure>
+  </testcase>
+  <system-out><![CDATA[14:37:36.447 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.three.ThreeIntegrationTest]: ThreeIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:37:36.466 [Test worker] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+14:37:36.467 [Test worker] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+14:37:36.660 [Test worker] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+14:37:36.663 [Test worker] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+14:37:36.669 [Test worker] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.1.3
+  API Version: 1.52
+  Operating System: Docker Desktop
+  Total Memory: 7837 MB
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
