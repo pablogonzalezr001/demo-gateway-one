@@ -1,0 +1,11 @@
+// Configuración básica multi-módulo
+allprojects {
+    repositories {
+        mavenCentral()
+    }
+}
+
+subprojects {
+    // Configuración común para subproyectos si fuera necesaria
+    // Por ahora cada microservicio tiene su propio build.gradle completo
+}

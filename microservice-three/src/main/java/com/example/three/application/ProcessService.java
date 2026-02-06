@@ -23,4 +23,9 @@ public class ProcessService {
         ProcessData data = new ProcessData(UUID.randomUUID().toString(), result);
         return repository.save(data);
     }
+
+    public void processEvent(String message) {
+        ProcessData data = new ProcessData(UUID.randomUUID().toString(), message);
+        repository.save(data);
+    }
 }

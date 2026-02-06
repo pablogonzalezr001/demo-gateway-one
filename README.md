@@ -29,10 +29,15 @@ Esta opción levanta todo el ecosistema (Database + 5 Microservicios) automátic
 - Docker y Docker Compose instalados.
 
 ### Pasos
+0. **Revisar jars**:
+./gradlew clean build
+docker build -t app .
 
+   
 1. **Construir y levantar**:
    ```bash
    docker compose up --build -d
+   docker ps
    ```
 
 2. **Poblar datos de prueba** (Opcional):

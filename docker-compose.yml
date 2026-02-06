@@ -6,6 +6,12 @@ services:
     volumes:
       - ./mongo-data:/data/db
 
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
   four:
     build:
       context: ./microservice-four
@@ -22,9 +28,11 @@ services:
     environment:
       - SPRING_DATA_MONGODB_URI=mongodb://mongodb:27017/db_three
       - MICROSERVICE_FOUR_URL=http://four:8084
+      - SPRING_RABBITMQ_HOST=rabbitmq
     depends_on:
       - mongodb
       - four
+      - rabbitmq
 
   two:
     build:
@@ -41,8 +49,10 @@ services:
       - "8081:8081"
     environment:
       - MICROSERVICE_TWO_URL=http://two:8082
+      - SPRING_RABBITMQ_HOST=rabbitmq
     depends_on:
       - two
+      - rabbitmq
 
   gateway:
     build:

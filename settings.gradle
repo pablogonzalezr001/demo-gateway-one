@@ -1,0 +1,3 @@
+rootProject.name = 'demo-gateway-one'
+
+include 'api-gateway', 'microservice-one', 'microservice-two', 'microservice-three', 'microservice-four', 'microservice-five'
