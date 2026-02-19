@@ -17,11 +17,9 @@ public class OneController {
     private final RestClient restClient;
     private final RabbitTemplate rabbitTemplate;
 
-    @Value("${microservice.two.url}")
-    private String microserviceTwoUrl;
-
     public OneController(RestClient.Builder builder,
-            org.springframework.amqp.rabbit.core.RabbitTemplate rabbitTemplate) {
+            org.springframework.amqp.rabbit.core.RabbitTemplate rabbitTemplate,
+            @Value("${microservice.two.url}") String microserviceTwoUrl) {
         this.restClient = builder.baseUrl(microserviceTwoUrl).build();
         this.rabbitTemplate = rabbitTemplate;
     }
@@ -56,6 +54,14 @@ public class OneController {
             throw new RuntimeException("Error en Structured Concurrency: " + e.getMessage(), e);
         }
     }
+
+    @org.springframework.web.bind.annotation.PostMapping("/publish-event")
+    public String publishEvent(
+            @org.springframework.web.bind.annotation.RequestBody java.util.Map<String, String> payload) {
+        String message = payload.getOrDefault("data", "default-message");
+        rabbitTemplate.convertAndSend(com.example.one.config.RabbitConfig.EXCHANGE_NAME, "event.one.created", message);
+        return "Message published: " + message;
+    }
 }
 
 record OneResponse(String message) {
@@ -65,11 +71,4 @@ record TwoResponse(String content) {
 }
 
 record CompositeResponse(String localResult, TwoResponse remoteResult) {
-    @org.springframework.web.bind.annotation.PostMapping("/publish-event")
-    public String publishEvent(
-            @org.springframework.web.bind.annotation.RequestBody java.util.Map<String, String> payload) {
-        String message = payload.getOrDefault("data", "default-message");
-        rabbitTemplate.convertAndSend(com.example.one.config.RabbitConfig.EXCHANGE_NAME, "event.one.created", message);
-        return "Message published: " + message;
-    }
 }
